@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>InstaAnalist</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <!-- SVG sprite loaded from icons/sprite.svg -->
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>InstaAnalist</h1>
+        <div class="subtitle">Identifica quem não te segue de volta</div>
+      </div>
+      <div class="counts">&nbsp;</div>
+    </header>
+
+    <p class="help">Abra seu perfil no Instagram e abra as janelas de <strong>Seguidores</strong> e <strong>Seguindo</strong> quando solicitado.</p>
+
+    <div class="buttons">
+      <button id="scan-followers" class="primary">Scan Seguidores</button>
+      <button id="scan-following">Scan Seguindo</button>
+      <button id="compare">Comparar</button>
+      <button id="clear-highlights">Limpar</button>
+    </div>
+
+    <div id="status" class="status">
+      <div id="spinner" class="spinner" hidden></div>
+      <div id="status-text"></div>
+    </div>
+
+    <ul id="not-followers-list" class="list" aria-live="polite"></ul>
+
+    <small class="note">Observação: role até o fim das janelas de seguidores/seguidos antes de escanear. Esta extensão não realiza exclusões automáticas.</small>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
